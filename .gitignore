@@ -44,3 +44,9 @@ Subjects/gait1018/*
 !Subjects/gait1018/*.osim
 !Subjects/gait1018/*.md
 !Subjects/gait1018/settings*.m
+
+!Subjects/gait1018_TTA_r/
+Subjects/gait1018_TTA_r/*
+!Subjects/gait1018_TTA_r/*.osim
+!Subjects/gait1018_TTA_r/*.md
+!Subjects/gait1018_TTA_r/settings*.m
