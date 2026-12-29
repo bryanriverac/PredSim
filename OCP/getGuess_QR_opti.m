@@ -71,6 +71,10 @@ end
 if guess.tf < 0.15
     guess.tf = 0.15;
 end
+% values above are for half a gait cycle
+if strcmp(S.misc.gaitmotion_type,'FullGaitCycle')
+    guess.tf = guess.tf*2;
+end
 
 %% Qs
 % The model is moving forward but with a standing position (Qs=0)
